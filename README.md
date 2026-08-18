@@ -34,7 +34,7 @@ An end-to-end project that forecasts product demand and uses the forecast to dri
 
 ## Why this project
 
-Built to connect a supply chain background (UW Foster, operations concentration; 3 years running a business with full P&L ownership) with hands-on data science — forecasting demand is only useful if it changes an inventory decision, so this project carries the model through to that decision rather than stopping at accuracy metrics.
+Built to connect a supply chain background with hands-on data science — forecasting demand is only useful if it changes an inventory decision, so this project carries the model through to that decision rather than stopping at accuracy metrics.
 
 ## Project structure
 
@@ -59,8 +59,6 @@ supply-chain-demand-forecasting/
 A linear regression predicts daily sales using two kinds of features:
 - **Trend** — a day-index term that captures the slow, steady growth in demand over time
 - **Seasonality** — day-of-week dummy variables that capture the weekend sales bump
-
-This is a deliberately simple, explainable model rather than a black box — good for a portfolio project because every input to the prediction can be described in plain language.
 
 ## How the inventory numbers work
 
