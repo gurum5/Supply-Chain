@@ -104,4 +104,3 @@ git branch -M main
 git remote add origin https://github.com/<your-username>/supply-chain-demand-forecasting.git
 git push -u origin main
 ```
-(Create the empty repo on GitHub.com first — click "New repository", don't initialize it with a README since you already have one.)
